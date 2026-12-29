@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WM Development</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="WM Development (Walid Mahfouz Development). Hosrayel 1107: sea view apartments in Hosrayel, Jbeil, starting from $99,000.">
+<meta name="theme-color" content="#101a2c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WM Development">
+<meta property="og:title" content="WM Development | Hosrayel 1107, sea view apartments from $99,000">
+<meta property="og:description" content="Your new home with a panoramic sea view. Sea view apartments in Hosrayel, Jbeil, starting from $99,000.">
+<meta property="og:image" content="https://wm-development.vercel.app/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-latin-600-normal.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="preload" as="image" href="assets/media/wm/hosrayel-day.webp" fetchpriority="high">
+<script>
+  (function () {
+    var h = document.documentElement; h.classList.add("js");
+    var seen = false;
+    try { seen = sessionStorage.getItem("wm-intro") === "1"; } catch (e) {}
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!seen && !still) h.classList.add("show-intro", "intro-playing");
+    var lang = "en";
+    try { lang = localStorage.getItem("wm-lang") === "ar" ? "ar" : "en"; } catch (e) {}
+    if (lang === "ar") { h.lang = "ar"; h.dir = "rtl"; }
+  })();
+</script>
+<script>
+  /* Visit counter: Vercel Web Analytics, loaded only on the live site (enable Analytics in the Vercel project) */
+  if (!/claude\.ai|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname)) {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    var va = document.createElement("script"); va.defer = true; va.src = "/_vercel/insights/script.js"; document.head.appendChild(va);
+  }
+</script>
+</head>
+<body>
+
+<!-- Shared drawings: the gold of the mark, the small ornament, and a line elevation used until a project has photos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="wmGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efdfb4"/><stop offset=".5" stop-color="#c9a866"/><stop offset="1" stop-color="#a5874a"/></linearGradient>
+  </defs>
+  <symbol id="frames" viewBox="0 0 120 44">
+    <g fill="none" stroke="currentColor" stroke-width="2.6">
+      <path d="M12 6v22"/><path d="M24 6v22"/><path d="M36 6v22"/>
+      <path d="M50 6h16a14.5 14.5 0 0 1 0 29H3"/>
+    </g>
+  </symbol>
+  <symbol id="elevation" viewBox="0 0 400 260">
+    <g fill="none" stroke="currentColor" stroke-width="1.4">
+      <path d="M20 236H380"/>
+      <path d="M60 236V196H340V236"/>
+      <path d="M84 196V150H316V196M84 150V104H292V150M108 104V60H268V104"/>
+      <path d="M84 173H316M84 127H292M108 82H268"/>
+      <path d="M130 150V196M176 150V196M222 150V196M268 150V196M130 104V150M176 104V150M222 104V150M150 60V104M192 60V104M234 60V104"/>
+      <path d="M96 52H280"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- Opening intro: the three bars rise, the D sweeps under them, the name settles on the gold band, then the panel lifts -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-stage">
+    <svg class="intro-mark" viewBox="0 0 116 56">
+      <g class="intro-bars" fill="url(#wmGold)"><rect x="12" y="6" width="13" height="31"/><rect x="30" y="6" width="13" height="31"/><rect x="48" y="6" width="13" height="31"/></g>
+      <path class="intro-folds" d="M25 37L30 6V37ZM43 37L48 6V37Z" fill="#8c7038"/>
+      <path class="intro-d" d="M66 6H92A21.5 21.5 0 0 1 92 49H2L10 41H92A13.5 13.5 0 0 0 92 14H66Z" fill="url(#wmGold)"/>
+    </svg>
+    <p class="intro-name"><span>Walid Mahfouz</span><small>Development</small></p>
+  </div>
+  <p class="intro-skip">Tap to skip</p>
+</div>
+
+<header class="site-header">
+  <div class="shell bar">
+    <a class="brand" href="#home" data-go="home" aria-label="WM Development, home">
+      <span class="wordmark"><img src="assets/img/mark.svg" alt="" width="116" height="56"><span class="wm-name"><b>Walid Mahfouz</b><small>Development</small></span></span>
+    </a>
+    <nav class="tabs" aria-label="Main">
+      <a href="#home" data-go="home" data-tab="home">Home</a>
+      <a href="#projects" data-go="projects" data-tab="projects">Projects</a>
+      <a href="#plan" data-go="plan" data-tab="plan">Payment plan</a>
+      <a href="#about" data-go="about" data-tab="about">About us</a>
+      <a href="#contact" data-go="contact" data-tab="contact">Contact us</a>
+    </nav>
+    <a class="saved-link" href="#saved" data-go="saved" aria-label="Saved projects">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1Z"/></svg>
+      <span data-saved-count>0</span>
+    </a>
+    <button class="lang" type="button" data-lang-toggle lang="ar">عربي</button>
+    <button class="btn small" type="button" data-visit>Book a site visit</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HOME ================= -->
+  <section class="view" id="view-home" aria-label="Home">
+    <div class="hero">
+      <div class="shell hero-grid">
+        <div class="hero-inner">
+          <p class="kicker">Hosrayel 1107 · Jbeil</p>
+          <h1 class="display xl">Your new home, with a panoramic sea view.</h1>
+          <svg class="frames" aria-hidden="true"><use href="#frames"/></svg>
+          <p class="lead">Sea view apartments in Hosrayel, starting from <b>$99,000</b>.</p>
+          <div class="actions">
+            <a class="btn accent" href="#plan" data-go="plan">Plan your payments</a>
+            <button class="btn line-light" type="button" data-visit="hosrayel-1107">Book a site visit</button>
+          </div>
+        </div>
+        <div class="hero-art" data-hero-art>
+          <div class="hero-media">
+            <div class="frame" data-img="hosrayel-day" data-eager></div>
+            <div class="frame" data-img="hosrayel-dusk"></div>
+          </div>
+          <div class="hero-switch" role="group" aria-label="Time of day">
+            <button type="button" data-light="day" aria-pressed="true">Day</button>
+            <button type="button" data-light="dusk" aria-pressed="false">Dusk</button>
+          </div>
+          <p class="hero-plate"><small>Starting from</small><strong>$99,000</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="finder-wrap shell">
+      <form class="finder" data-finder aria-label="Plan your purchase">
+        <label class="finder-field" for="find-aim"><span>I'm buying to</span>
+          <select id="find-aim" name="aim">
+            <option value="live">Live in it</option>
+            <option value="holiday">Have a holiday home</option>
+            <option value="invest">Invest</option>
+          </select>
+        </label>
+        <label class="finder-field" for="find-budget"><span>My budget</span>
+          <select id="find-budget" name="budget">
+            <option value="99000">From $99,000</option>
+            <option value="125000">Around $125,000</option>
+            <option value="175000">Around $175,000</option>
+            <option value="225000">Above $200,000</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Plan my payments</button>
+      </form>
+    </div>
+
+    <div class="facts shell" role="list">
+      <div role="listitem"><strong>$99,000</strong><span>starting price at Hosrayel 1107</span></div>
+      <div role="listitem"><strong>Sea view</strong><span>panoramic, over the Mediterranean</span></div>
+      <div role="listitem"><strong>220 m</strong><span>Hosrayel's height above the sea</span></div>
+      <div role="listitem"><strong>44 km</strong><span>north of Beirut, in the Jbeil district</span></div>
+    </div>
+
+    <section class="band shell" aria-labelledby="spaces-title">
+      <div class="head-row">
+        <h2 class="display l" id="spaces-title">Hosrayel 1107, up close</h2>
+        <p class="muted head-note">Three looks at the building, from WM Development's own renders.</p>
+      </div>
+      <div class="spaces">
+        <article class="space">
+          <div class="frame" data-img="hosrayel-terraces"></div>
+          <div class="space-copy">
+            <p class="tag">From $99,000</p>
+            <h3 class="display m">Sea view apartments</h3>
+            <p>Apartments in Hosrayel with a panoramic sea view.</p>
+            <a class="btn accent small" href="#sell" data-go="sell">Get the price list</a>
+          </div>
+        </article>
+        <article class="space">
+          <div class="frame" data-img="hosrayel-dusk"></div>
+          <div class="space-copy">
+            <p class="tag">The building</p>
+            <h3 class="display m">Stone and wide terraces</h3>
+            <p>A stone facade, deep terraces and glass railings, stepped along the slope.</p>
+            <a class="btn accent small" href="#hosrayel-1107" data-go="hosrayel-1107">See the project</a>
+          </div>
+        </article>
+        <article class="space">
+          <div class="frame" data-img="hosrayel-street"></div>
+          <div class="space-copy">
+            <p class="tag">At street level</p>
+            <h3 class="display m">Coming home</h3>
+            <p>A lit stone wall, planting, and the parking entrance right on the road.</p>
+            <button class="btn accent small" type="button" data-visit="hosrayel-1107">Book a site visit</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band shell" aria-labelledby="help-title">
+      <h2 class="display l" id="help-title">What we do</h2>
+      <div class="services">
+        <article class="service">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M6 42h36M10 42V16l28-6v32M10 24h28M10 32h28M18 42V16M28 42V12"/></svg>
+          <h3>We build</h3>
+          <p>Residential buildings designed around terraces, light and the view.</p>
+          <a class="link" href="#projects" data-go="projects">See our projects</a>
+        </article>
+        <article class="service">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M8 42V20L24 8l16 12v22H8ZM18 42V30h12v12M24 8v6"/><circle cx="24" cy="21" r="3"/></svg>
+          <h3>We sell</h3>
+          <p>Sea view apartments at Hosrayel 1107, starting from $99,000.</p>
+          <a class="link" href="#plan" data-go="plan">Plan your payments</a>
+        </article>
+        <article class="service">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M8 10h32v24H22l-9 7v-7H8Z"/><path d="M16 19h16M16 26h10"/></svg>
+          <h3>We answer</h3>
+          <p>Prices, floor plans and what is still available, from our team on WhatsApp.</p>
+          <a class="link" data-wa-general target="_blank" rel="noopener">Ask on WhatsApp</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wide" aria-labelledby="direct-title">
+      <div class="wide-media frame" data-img="hosrayel-night"></div>
+      <div class="wide-copy">
+        <p class="kicker">Hosrayel 1107</p>
+        <h2 class="display l" id="direct-title">The sea, from your own terrace.</h2>
+        <p>Sea view apartments in Hosrayel, starting from $99,000. Ask for the floor plans and what is still available.</p>
+        <div class="actions">
+          <a class="btn accent" href="#plan" data-go="plan">Plan your payments</a>
+          <a class="btn line-light" data-wa-general target="_blank" rel="noopener">Ask on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band shell" aria-labelledby="home-projects">
+      <div class="head-row">
+        <h2 class="display l" id="home-projects">Our projects</h2>
+        <a class="link" href="#projects" data-go="projects">All projects</a>
+      </div>
+      <div class="cards two" data-cards></div>
+    </section>
+
+    <section class="band shell includes-band" aria-labelledby="includes-title">
+      <h2 class="display l" id="includes-title">The short answers</h2>
+      <div class="includes">
+        <div><h3>How much?</h3><p>Hosrayel 1107 starts from $99,000.</p></div>
+        <div><h3>Where?</h3><p>Hosrayel, in the Jbeil district, 44 km north of Beirut.</p></div>
+        <div><h3>Floor plans?</h3><p>Ask for them and we send them on WhatsApp.</p></div>
+        <div><h3>Can I visit?</h3><p>Yes. Pick a day and we confirm the time with you.</p></div>
+      </div>
+    </section>
+
+    <section class="land" id="sell" aria-labelledby="land-title">
+      <div class="shell band land-grid">
+        <div class="land-copy">
+          <p class="kicker">Price list</p>
+          <h2 class="display l" id="land-title">Get the price list and floor plans.</h2>
+          <p class="lead">Tell us what you are looking for. We reply on WhatsApp with what is available.</p>
+          <ul class="ticks">
+            <li>Sea view apartments in Hosrayel</li>
+            <li>Starting from $99,000</li>
+            <li>Answers from WM Development's own team</li>
+          </ul>
+        </div>
+        <div class="land-card">
+          <div data-land-slot></div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="view" id="view-projects" aria-labelledby="projects-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <p class="kicker">Hosrayel · Jbeil</p>
+        <h1 class="display xl" id="projects-title">Projects</h1>
+        <p class="lead">Our buildings. Ask us about any of them.</p>
+      </div>
+    </div>
+    <div class="shell band">
+      <div class="filters" role="group" aria-label="Filter projects" data-filters></div>
+      <div class="rows" data-rows aria-live="polite"></div>
+    </div>
+    <section class="map-band" aria-labelledby="map-title">
+      <div class="shell band map-grid">
+        <div class="map-copy">
+          <h2 class="display l" id="map-title">Where we build</h2>
+          <p class="muted">Hosrayel sits on the hills of the Jbeil district, 220 m above the sea and a short drive north of Byblos.</p>
+          <ul class="map-legend" data-map-legend></ul>
+          <p class="fine-note">Locations on the map are approximate. Open the project in Google Maps for directions.</p>
+        </div>
+        <div class="map-wrap" data-map></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= PROJECT DETAIL ================= -->
+  <section class="view" id="view-project" hidden>
+    <div class="shell">
+      <a class="back" href="#projects" data-go="projects"><span aria-hidden="true">←</span> All projects</a>
+      <div class="detail" data-detail></div>
+    </div>
+    <div class="shell band" data-gallery-wrap hidden>
+      <h2 class="display m" data-gallery-title>Gallery</h2>
+      <div class="gallery" data-gallery></div>
+    </div>
+    <div class="shell band more-projects" data-more-wrap>
+      <h2 class="display l">More projects</h2>
+      <div class="cards three" data-more></div>
+    </div>
+  </section>
+
+  <!-- ================= PAYMENT PLAN ================= -->
+  <section class="view" id="view-plan" aria-labelledby="plan-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <p class="kicker">Hosrayel 1107 · from $99,000</p>
+        <h1 class="display xl" id="plan-title">Plan your payments</h1>
+        <p class="lead">Set a price, a down payment and a number of months. See what it comes to, then send it to us.</p>
+      </div>
+    </div>
+    <div class="shell band studio">
+      <div class="studio-preview">
+        <figure class="preview-stage frame" data-img="hosrayel-dusk" style="margin:0"><figcaption>Hosrayel 1107 · <b dir="ltr">from $99,000</b></figcaption></figure>
+        <div class="board" aria-label="Your plan">
+          <div class="sum"><small data-sum-label="down">Down payment</small><strong data-sum="down">$0</strong></div>
+          <div class="sum"><small>Remaining</small><strong data-sum="rest">$0</strong></div>
+          <div class="sum"><small data-sum-label="month">Per month</small><strong data-sum="month">$0</strong></div>
+          <div class="sum"><small>Price you set</small><strong data-sum="price">$0</strong></div>
+        </div>
+        <div class="timeline" data-timeline aria-hidden="true"></div>
+      </div>
+      <form class="studio-form" data-studio novalidate>
+        <fieldset class="opt">
+          <legend>Price you have in mind</legend>
+          <div class="price-row">
+            <input type="range" name="price" min="99000" max="400000" step="1000" value="99000" aria-label="Price in US dollars">
+            <label class="price-box"><span>$</span><input type="text" inputmode="numeric" name="priceText" aria-label="Price in US dollars" dir="ltr"></label>
+          </div>
+          <p class="fine-note">Hosrayel 1107 starts from $99,000. The price of each apartment comes from our team.</p>
+        </fieldset>
+        <fieldset class="opt"><legend>Down payment</legend><div class="opt-row" data-opts="down"></div></fieldset>
+        <fieldset class="opt"><legend>Pay the rest over</legend><div class="opt-row" data-opts="term"></div>
+          <p class="fine-note">This is your own estimate, not an offer. WM Development confirms the payment terms.</p>
+        </fieldset>
+        <fieldset class="opt"><legend>I'm buying to</legend><div class="opt-row" data-opts="aim"></div></fieldset>
+        <div class="brief">
+          <h2 class="display m">Send your plan</h2>
+          <p class="muted">We reply with the apartments available, their prices and the terms we can offer.</p>
+          <div class="two">
+            <div class="field"><label for="studio-name">Full name</label><input id="studio-name" name="fullname" autocomplete="name"></div>
+            <div class="field"><label for="studio-phone">Phone number</label><input id="studio-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+961" dir="ltr"></div>
+          </div>
+          <p class="form-msg" role="status"></p>
+          <a class="btn accent" data-studio-send target="_blank" rel="noopener">Send my plan on WhatsApp</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="view" id="view-about" aria-labelledby="about-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <p class="kicker">Walid Mahfouz Development</p>
+        <h1 class="display xl" id="about-title">About us</h1>
+        <p class="lead">Residential buildings by Walid Mahfouz Development.</p>
+      </div>
+    </div>
+
+    <div class="shell band about-intro">
+      <div class="since">
+        <img src="assets/img/mark.svg" alt="" width="116" height="56">
+        <span>Homes built around terraces, light and the view.</span>
+      </div>
+      <div class="prose">
+        <p>WM Development is the building company of Walid Mahfouz. Our current project, Hosrayel 1107, offers sea view apartments in Hosrayel, in the Jbeil district, starting from $99,000.</p>
+        <p>More about the company, its finished buildings and its team will be added to this page.</p>
+      </div>
+    </div>
+
+    <div class="process-band">
+      <div class="shell band">
+        <h2 class="display l">From first message to keys</h2>
+        <ol class="process">
+          <li><h3>Ask</h3><p>Message us for the price list and the floor plans.</p></li>
+          <li><h3>Visit</h3><p>See the site in Hosrayel with our team.</p></li>
+          <li><h3>Agree</h3><p>Choose your apartment and agree the payment terms with us.</p></li>
+          <li><h3>Move in</h3><p>Receive your keys.</p></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="shell band offices" data-offices></div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="view" id="view-contact" aria-labelledby="contact-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <p class="kicker">Book · Ask · Visit</p>
+        <h1 class="display xl" id="contact-title">Contact us</h1>
+        <p class="lead">Book a site visit, or ask about any apartment.</p>
+      </div>
+    </div>
+    <div class="shell band contact-grid">
+      <div class="contact-info">
+        <div>
+          <h2 class="display m">Call or WhatsApp</h2>
+          <ul class="phones" data-phones></ul>
+        </div>
+        <div>
+          <h2 class="display m">Visit the project</h2>
+          <ul class="office-list" data-office-list></ul>
+        </div>
+        <div>
+          <h2 class="display m">Follow the build</h2>
+          <p><a class="link" data-ig target="_blank" rel="noopener"></a></p>
+        </div>
+      </div>
+      <div class="form-card">
+        <h2 class="display m">Book a site visit</h2>
+        <p class="muted">Tell us when suits you. Your request opens in WhatsApp, ready to send.</p>
+        <div data-form-slot="contact"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="shell cta-inner">
+    <div>
+      <h2 class="display l" id="cta-title">Your new home starts with a visit.</h2>
+      <p>See Hosrayel 1107 with our team.</p>
+    </div>
+    <button class="btn accent" type="button" data-visit="hosrayel-1107">Book a site visit</button>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="shell foot">
+    <div class="foot-brand">
+      <span class="wordmark"><img src="assets/img/mark.svg" alt="" width="116" height="56"><span class="wm-name"><b>Walid Mahfouz</b><small>Development</small></span></span>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#home" data-go="home">Home</a>
+      <a href="#projects" data-go="projects">Projects</a>
+      <a href="#plan" data-go="plan">Payment plan</a>
+      <a href="#about" data-go="about">About us</a>
+      <a href="#contact" data-go="contact">Contact us</a>
+    </nav>
+    <div class="foot-contact" data-foot-contact></div>
+  </div>
+  <div class="shell fine">© <span data-year>2026</span> WM Development. Hosrayel, Lebanon. <span>Demo preview, not yet the official website. Logo redrawn. Pictures from WM Development's Instagram, enlarged.</span></div>
+</footer>
+
+<dialog class="sheet" id="visitSheet" aria-labelledby="sheet-title">
+  <div class="sheet-inner">
+    <div class="sheet-top">
+      <h2 class="display m" id="sheet-title">Book a site visit</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Close">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+      </button>
+    </div>
+    <div data-form-slot="sheet"></div>
+  </div>
+</dialog>
+
+<div class="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+  <button class="icon-btn lb-close" type="button" data-lb-close aria-label="Close photo">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+  </button>
+  <button class="lb-nav prev" type="button" data-lb-prev aria-label="Previous photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2L4 8l6 6" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></button>
+  <button class="lb-nav next" type="button" data-lb-next aria-label="Next photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2l6 6-6 6" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<a class="fab" data-wa-general target="_blank" rel="noopener" aria-label="Chat with WM Development on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M9.3 8.2c-.4 1.3.2 3 1.7 4.5s3.2 2.2 4.5 1.8l.6-1.3-1.7-1-.9.7c-.7-.3-1.5-1.1-1.9-1.9l.7-.900-1-1.7Z" fill="currentColor" stroke="none"/></svg>
+</a>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
